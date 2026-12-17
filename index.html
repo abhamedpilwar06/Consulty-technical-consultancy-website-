@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find trusted independent technical consultants for your next project.">
+  <title>Consultly — Find the right expertise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Consultly home"><span class="brand-mark">C</span><span>consultly<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span><span></span></button>
+      <nav id="primaryNav" class="primary-nav" aria-label="Main navigation">
+        <a href="#consultants" class="nav-link">Find talent</a>
+        <a href="#categories" class="nav-link">Browse skills</a>
+        <a href="#solutions" class="nav-link">Solutions</a>
+        <a href="#about" class="nav-link">How it works</a>
+        <a href="contact.html" class="nav-link">For consultants</a>
+        <a href="contact.html" class="btn btn-small btn-dark nav-cta">Hire an expert <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-pad" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE EXPERTISE YOU NEED, WHEN YOU NEED IT</div>
+          <h1>The right talent.<br><em>For work that matters.</em></h1>
+          <p class="hero-lead">Build your team with experienced independent consultants. Discover proven specialists across technology, strategy, design and more — ready to make an impact.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#consultants">Find your expert <span>↗</span></a><a class="text-link" href="#about">See how it works <span>→</span></a></div>
+          <div class="hero-proof"><div class="avatar-stack"><img src="https://i.pravatar.cc/80?img=12" alt=""><img src="https://i.pravatar.cc/80?img=32" alt=""><img src="https://i.pravatar.cc/80?img=47" alt=""><span>+</span></div><div><strong>Expert minds. Real impact.</strong><small>Independent experts. Carefully curated.</small></div></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrap"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85" alt="Consultants collaborating around a table"></div>
+          <div class="floating-card float-top"><span class="float-icon">✦</span><div><strong>Find your fit</strong><small>Expertise that moves you forward</small></div></div>
+          <div class="floating-card float-bottom"><div class="mini-check">✓</div><div><strong>Built on experience</strong><small>People-first, outcome-focused</small></div></div>
+          <div class="hero-stamp"><span>GOOD PEOPLE.</span><b>GREAT<br>THINKING.</b><span>BETTER OUTCOMES.</span></div>
+        </div>
+      </div>
+      <div class="container search-container">
+        <form class="search-panel" id="heroSearch" role="search">
+          <label class="search-field"><span class="search-icon">⌕</span><span><small>WHAT DO YOU NEED HELP WITH?</small><input id="heroQuery" type="search" placeholder="Try “cloud architecture” or “strategy”"></span></label>
+          <label class="search-field select-field"><span class="search-icon">⌖</span><span><small>EXPERTISE AREA</small><select id="heroCategory"><option value="">All expertise</option><option>Technology</option><option>Business Strategy</option><option>Finance</option><option>Marketing</option><option>Human Resources</option><option>Design</option></select></span></label>
+          <button class="btn btn-primary search-btn" type="submit">Find an expert <span>→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="trust-strip"><div class="container trust-inner"><span>EXPERTISE FOR EVERY NEXT STEP</span><div class="trust-items"><b>TECHNOLOGY</b><b>BUSINESS</b><b>FINANCE</b><b>PEOPLE</b><b>CREATIVE</b></div></div></section>
+    <section class="proof-band"><div class="container proof-grid"><div><strong>6+</strong><span>Expertise categories</span></div><div><strong>6</strong><span>Featured consultants</span></div><div><strong>4</strong><span>Major Indian tech hubs</span></div><div><strong>100%</strong><span>People-first approach</span></div></div></section>
+
+    <section class="section-pad" id="categories">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow">EXPLORE BY EXPERTISE</div><h2>What can we help<br><em>you solve?</em></h2></div><p>From a big-picture strategy to a highly specialised technical challenge, find the knowledge to make progress.</p></div>
+        <div class="category-grid" id="categoryGrid">
+          <button class="category-card" data-category="Technology"><span class="category-icon">⌘</span><span><strong>Technology</strong><small>Engineering, cloud, data & AI</small></span><b>↗</b></button>
+          <button class="category-card" data-category="Business Strategy"><span class="category-icon">↗</span><span><strong>Business strategy</strong><small>Growth, operations & change</small></span><b>↗</b></button>
+          <button class="category-card" data-category="Finance"><span class="category-icon">◈</span><span><strong>Finance</strong><small>Planning, risk & analysis</small></span><b>↗</b></button>
+          <button class="category-card" data-category="Marketing"><span class="category-icon">✳</span><span><strong>Marketing</strong><small>Brand, digital & research</small></span><b>↗</b></button>
+          <button class="category-card" data-category="Human Resources"><span class="category-icon">♧</span><span><strong>People & HR</strong><small>Talent, culture & leadership</small></span><b>↗</b></button>
+          <button class="category-card" data-category="Design"><span class="category-icon">✎</span><span><strong>Design</strong><small>Product, UX & service design</small></span><b>↗</b></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad featured-section" id="consultants">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow">MEET THE PEOPLE BEHIND THE PROGRESS</div><h2>Featured <em>consultants.</em></h2></div><p>Independent thinkers, trusted specialists and practical problem-solvers — ready to help you move forward.</p></div>
+        <div class="directory-tools">
+          <label class="directory-search"><span>⌕</span><input id="directorySearch" type="search" placeholder="Search skills, roles or consultant names..." aria-label="Search consultants"></label>
+          <select id="directoryCategory" aria-label="Filter by expertise"><option value="">All expertise</option><option>Technology</option><option>Business Strategy</option><option>Finance</option><option>Marketing</option><option>Human Resources</option><option>Design</option></select>
+          <select id="directoryLocation" aria-label="Filter by location"><option value="">All locations</option><option>Pune</option><option>Mumbai</option><option>Bengaluru</option><option>Hyderabad</option><option>Remote</option></select>
+          <select id="directoryExperience" aria-label="Filter by experience"><option value="">Any experience</option><option value="5">5+ years</option><option value="10">10+ years</option></select>
+          <select id="directorySort" aria-label="Sort consultants"><option value="featured">Sort: Featured</option><option value="name">Name: A–Z</option><option value="experience">Most experienced</option></select>
+        </div>
+        <div class="consultant-grid" id="consultantGrid" aria-live="polite"></div>
+        <div class="directory-bottom"><span id="resultCount"></span><button class="btn btn-outline" id="clearFilters" type="button">Clear filters ↺</button></div>
+      </div>
+    </section>
+
+    <section class="section-pad solutions-section" id="solutions">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow">FLEXIBLE WAYS TO WORK TOGETHER</div><h2>Expertise that fits<br><em>your way of working.</em></h2></div><p>Whether you need one specialist or support for a bigger initiative, discover a flexible way to move your work forward.</p></div>
+        <div class="solution-grid">
+          <article class="solution-card"><span class="solution-number">01</span><div class="solution-icon">✦</div><h3>Hire an independent expert</h3><p>Bring in a specialist for a focused project, a short-term need or ongoing advisory support.</p><a href="contact.html">Find an expert <b>↗</b></a></article>
+          <article class="solution-card solution-featured"><span class="solution-number">02</span><div class="solution-icon">⌘</div><h3>Build your project team</h3><p>Combine complementary skills across technology, business and design to tackle complex work.</p><a href="contact.html">Build your team <b>↗</b></a></article>
+          <article class="solution-card"><span class="solution-number">03</span><div class="solution-icon">◎</div><h3>Find specialist advice</h3><p>Get a fresh perspective, validate a plan or solve a challenge with experienced guidance.</p><a href="contact.html">Talk to us <b>↗</b></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="member-showcase section-pad" id="about">
+      <div class="container showcase-grid">
+        <div class="showcase-photo"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1100&q=85" alt="Team discussing a project in a bright meeting room"><div class="photo-note"><span>01 / 03</span><strong>Good work is<br>always collaborative.</strong></div></div>
+        <div class="showcase-copy"><div class="eyebrow">HOW CONSULTLY WORKS</div><h2>People first.<br><em>Progress always.</em></h2><p>From the first conversation to the final shortlist, Consultly makes it easier to find independent professionals whose experience matches your goals.</p>
+          <div class="steps"><div class="step"><span>01</span><div><strong>Tell us what you need</strong><small>Explore disciplines or search for a specific skill.</small></div></div><div class="step"><span>02</span><div><strong>Find your people</strong><small>Compare experience and discover the right fit.</small></div></div><div class="step"><span>03</span><div><strong>Make progress</strong><small>Connect and take your next step with confidence.</small></div></div></div>
+          <a class="btn btn-dark" href="#consultants">Meet our consultants <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band"><div class="container cta-inner"><div><div class="eyebrow light">YOUR NEXT CHAPTER STARTS HERE</div><h2>Ready to move forward?<br><em>Let’s find the right people.</em></h2></div><a class="btn btn-light" href="contact.html">Start hiring <span>↗</span></a></div></section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark">C</span><span>consultly<span class="brand-dot">.</span></span></a><p>Connecting people with the expertise to make meaningful progress.</p><div class="socials"><a href="#contact" aria-label="LinkedIn">in</a><a href="#contact" aria-label="Instagram">ig</a><a href="#contact" aria-label="X">𝕏</a></div></div>
+      <div class="footer-col"><h3>Explore</h3><a href="#home">Home</a><a href="#consultants">Find consultants</a><a href="#categories">Expertise areas</a><a href="#about">How it works</a></div>
+      <div class="footer-col"><h3>Get in touch</h3><a href="mailto:hello@consultly.example">hello@consultly.example</a><a href="#contact">Contact our team</a><span>Monday – Friday</span><span>9:00 AM – 6:00 PM IST</span></div>
+      <div class="footer-contact"><h3>Let's start a conversation.</h3><p>Tell us what you're working on and we'll help you find the right direction.</p><a class="footer-arrow" href="contact.html">Send an enquiry <span>↗</span></a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Consultly. All rights reserved. <span class="demo-note">Independent directory concept — sample profiles shown.</span></span><span>Built for better connections.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
